@@ -1,8 +1,8 @@
 # nt for Mac: the notes repository in a window, nt's mark in the menu bar. Signed with a Developer
 # ID and notarized; scripts/release.sh in w4jnl/nt writes this file at every tag.
 cask "nt-app" do
-  version "0.9.9"
-  sha256 "20cc3585147a9c606914cdb7e4b5f6e9b7bdb69e1ec075caa4f7e9620c12ddf5"
+  version "0.9.10"
+  sha256 "5ce2b180c30bfa55a80f413d332b20311582de2d3fb4ee1dacdf64dbda20f76a"
 
   url "https://github.com/w4jnl/nt/releases/download/v#{version}/nt-#{version}.dmg"
   name "nt"
