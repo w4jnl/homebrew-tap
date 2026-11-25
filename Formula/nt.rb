@@ -3,8 +3,8 @@
 class Nt < Formula
   desc "Plain markdown notes, synced by git"
   homepage "https://github.com/w4jnl/nt"
-  url "https://github.com/w4jnl/nt/archive/refs/tags/v0.9.8.tar.gz"
-  sha256 "568ab6c9172ca1706548be1d5155ab6794613a74a9309f3f7908eaac0f90ce19"
+  url "https://github.com/w4jnl/nt/archive/refs/tags/v0.9.9.tar.gz"
+  sha256 "3ed366c10455f9112561a5cd44e9defe5445c7b5e71107663f9147162f44419a"
   license "MIT"
   head "https://github.com/w4jnl/nt.git", branch: "main"
 
