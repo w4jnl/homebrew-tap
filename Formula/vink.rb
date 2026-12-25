@@ -3,8 +3,8 @@
 class Vink < Formula
   desc "Self-hosted heartbeat and uptime monitor"
   homepage "https://github.com/w4jnl/vink"
-  url "https://github.com/w4jnl/vink/archive/refs/tags/v0.4.0.tar.gz"
-  sha256 "6d501663e22bb6117633f10c96c144335af7c60cd873f85a75027bbcc0c1718e"
+  url "https://github.com/w4jnl/vink/archive/refs/tags/v0.5.0.tar.gz"
+  sha256 "7bbb7ba9208298272973f7b0c5d92b23aaa07109c6d7bfa4d7ebe23400eaee7f"
   license "MIT"
   head "https://github.com/w4jnl/vink.git", branch: "main"
 
