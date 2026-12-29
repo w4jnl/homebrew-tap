@@ -9,8 +9,8 @@ class Scout < Formula
   homepage "https://github.com/w4jnl/scout"
   url "git@github.com:w4jnl/scout.git",
       using:    :git,
-      tag:      "v0.7.0",
-      revision: "4bda93d19dea1cdada4d9e6b0bb23e1b73335870" # scripts/release.sh keeps these two lines current
+      tag:      "v0.7.1",
+      revision: "41cae088944e534dc275193edc54f5feed05970f" # scripts/release.sh keeps these two lines current
   head "git@github.com:w4jnl/scout.git", using: :git, branch: "main"
 
   depends_on "go" => :build
