@@ -1,8 +1,8 @@
 class Flok < Formula
   desc "Herdr-like agent sidebar for tmux"
   homepage "https://github.com/w4jnl/flok"
-  url "https://github.com/w4jnl/flok/archive/refs/tags/v0.17.0.tar.gz"
-  sha256 "2e7c0b2d8ac639f18f4751206dea43fcb8940bfc97b1cc3479cb5dc021f61454"
+  url "https://github.com/w4jnl/flok/archive/refs/tags/v0.18.0.tar.gz"
+  sha256 "d7fdad50d6da9f76eb489be3c1258f306c5d59bb7b1b11dce988c91b78fc7a24"
   license "MIT"
   head "https://github.com/w4jnl/flok.git", branch: "main"
 
